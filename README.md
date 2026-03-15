@@ -40,19 +40,19 @@ Here are the visual references for the modification:
 
 ### 1. The Problem
 ![Image 1](images/1.jpg)
-*Description: (Voliteľné: Pôvodný valec pred úpravou)*
+*Description: (Pôvodný valec pred úpravou)*
 
 ### 2. The Solution - Internal Cavity
 ![Image 2](images/2.jpg)
-*Description: (Voliteľné:  Tlačený diel s dutinou na podložky)*
+*Description: ( Tlačený diel s dutinou na podložky)*
 
 ### 3. Assembly - Adding Weights
 ![Image 3](images/3.jpg)
-*Description: (Voliteľné: Tlačený diel s dutinou na podložky)*
+*Description: ( Tlačený diel s dutinou na podložky)*
 
 ### 4. Final Result
 ![Image 4](images/4.jpg)
-*Description: (Voliteľné: Tlačený diel s dutinou na podložky)*
+*Description: (Tlačený diel s dutinou na podložky)*
 
 ---
 *Feel free to open an issue or join the discussion on the club forum if you have any questions!*
